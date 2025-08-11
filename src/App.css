@@ -1,0 +1,21 @@
+.App {
+  width: 90%;
+  max-width: 500px;
+}
+
+h1 {
+  color: #2c3e50;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+
+.music {
+  background-color: #e8f5e9; 
+  border: 1px solid #c8e6c9; 
+  border-radius: 5px;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  text-align: center;
+ 
+}
